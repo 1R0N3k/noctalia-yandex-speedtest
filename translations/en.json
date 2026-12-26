@@ -12,7 +12,7 @@
     },
     "running": {
       "title": "Testing\u2026",
-      "hint": "Measuring download, upload and ping via Yandex Internetomir. This takes a few seconds."
+      "hint": "Measuring download, upload and ping via Yandex Internetometer. This takes a few seconds."
     },
     "ok": {
       "title": "Speed test",
@@ -24,7 +24,7 @@
     },
     "missing_dependency": {
       "title": "internetometer is not installed",
-      "hint": "Install the internetometer CLI (Yandex Internetomir wrapper), then run a test."
+      "hint": "Install the internetometer CLI (Yandex Internetometer wrapper), then run a test."
     }
   },
   "error": {

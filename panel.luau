@@ -95,7 +95,7 @@ local RING_SIZE = 130
 local TICK_RADIUS = 70
 local LABEL_RADIUS = 52
 
--- Minimum angular spacing (degrees) between neighbouring scale labels: closer
+-- Minimum angular spacing (degrees) between neighboring scale labels: closer
 -- than this and the numbers visually collide.
 local MIN_LABEL_SPACING = 30
 
@@ -152,7 +152,7 @@ local function gaugeSection()
     end
     local children = {}
     local slot = 0
-    -- Place `child` with its centre at (dx, dy) inside the gauge box.
+    -- Place `child` with its center at (dx, dy) inside the gauge box.
     local function place(child, dx, dy)
         slot += 1
         table.insert(children, ui.column({

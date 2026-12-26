@@ -5,7 +5,7 @@ plugin_api = 55
 author = "1R0N3k"
 license = "MIT"
 icon = "gauge"
-description = "Internet speed test via Yandex Internetomir (internetometer CLI)"
+description = "Internet speed test via Yandex Internetometer (internetometer CLI)"
 tags = ["bar", "panel", "service", "network", "indicator"]
 dependencies = ["internetometer"]
 

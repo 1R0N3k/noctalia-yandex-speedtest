@@ -132,7 +132,7 @@ Works in Russia without a VPN — no Ookla.
 
 ## Features
 
-- Download / upload / ping measured via Yandex Internetomir
+- Download / upload / ping measured via Yandex Internetometer
 - Ring gauge with a tick scale (step configurable) plus stat tiles for
   download, upload and ping in the system palette colors
 - Connection info (ISP, region, IPv4) and the time of the last test

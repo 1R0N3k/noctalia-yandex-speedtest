@@ -102,7 +102,7 @@ local function render()
         name, color = "alert-triangle", "error"
     else
         -- "ok", "idle", unknown, or not published yet: the neutral palette
-        -- role every other bar widget renders with; the accent colour is
+        -- role every other bar widget renders with; the accent color is
         -- reserved for the running state.
         name, color = configuredGlyph(), "on_surface"
     end
