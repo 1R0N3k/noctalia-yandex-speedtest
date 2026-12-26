@@ -1,0 +1,100 @@
+{
+  "title": "Yandex Speedtest",
+  "cli_lang": "en",
+  "unit": {
+    "mbps": "Mbps",
+    "ms": "ms"
+  },
+  "state": {
+    "idle": {
+      "title": "No test yet",
+      "hint": "Run a test to measure your internet speed."
+    },
+    "running": {
+      "title": "Testing\u2026",
+      "hint": "Measuring download, upload and ping via Yandex Internetomir. This takes a few seconds."
+    },
+    "ok": {
+      "title": "Speed test",
+      "hint": ""
+    },
+    "error": {
+      "title": "Test failed",
+      "hint": "Check your connection and try again."
+    },
+    "missing_dependency": {
+      "title": "internetometer is not installed",
+      "hint": "Install the internetometer CLI (Yandex Internetomir wrapper), then run a test."
+    }
+  },
+  "error": {
+    "test_failed": "The speed could not be measured",
+    "timed_out": "The speed test timed out",
+    "invalid_json": "internetometer returned invalid JSON",
+    "failed_to_start": "internetometer could not be started"
+  },
+  "notify": {
+    "test_done": "Speed test finished",
+    "test_body": "\u2193 {download} \u00b7 \u2191 {upload} Mbps \u00b7 ping {ping} ms"
+  },
+  "widget": {
+    "tooltip": {
+      "hints": "Left-click: details panel \u00b7 Right-click: run test",
+      "download": "Download",
+      "upload": "Upload",
+      "ping": "Ping",
+      "isp": "ISP",
+      "updated": "Updated",
+      "last_refresh_failed": "Last refresh failed"
+    }
+  },
+  "panel": {
+    "download": "Download",
+    "upload": "Upload",
+    "ping": "Ping",
+    "isp": "ISP",
+    "region": "Region",
+    "ipv4": "IPv4",
+    "test_now": "Run test",
+    "refresh": "Run a new test",
+    "close": "Close"
+  },
+  "settings": {
+    "command": {
+      "label": "Speedtest command",
+      "description": "Binary used to run the test. Must support `-all -json -lang -timeout` (internetometer)."
+    },
+    "timeout_sec": {
+      "label": "Timeout (seconds)",
+      "description": "How long a single speed test may run (10\u2013300). Default 30: lower values can cut the measurement short."
+    },
+    "gauge_max": {
+      "label": "Gauge maximum (Mbps)",
+      "description": "Download speed that fills the gauge ring completely (50\u20135000)."
+    },
+    "tick_step": {
+      "label": "Tick step (Mbps)",
+      "description": "Spacing of the tick marks and labels on the gauge scale."
+    },
+    "glyph": {
+      "label": "Icon",
+      "description": "Tabler icon name shown in the bar."
+    },
+    "running_color": {
+      "label": "Test animation color",
+      "description": "Color of the spinning bar glyph and the panel refresh button while a test runs: a system palette role or a custom color.",
+      "options": {
+        "primary": "Primary",
+        "secondary": "Secondary",
+        "tertiary": "Tertiary",
+        "error": "Error",
+        "on_surface": "Text color",
+        "custom": "Custom\u2026"
+      }
+    },
+    "running_color_custom": {
+      "label": "Custom animation color",
+      "description": "Hex color used when the test animation color is set to Custom."
+    }
+  }
+}

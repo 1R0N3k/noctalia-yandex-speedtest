@@ -1,0 +1,94 @@
+id = "1R0N3k/yandex-speedtest"
+name = "Yandex Speedtest"
+version = "1.1.0"
+plugin_api = 55
+author = "1R0N3k"
+license = "MIT"
+icon = "gauge"
+description = "Internet speed test via Yandex Internetomir (internetometer CLI)"
+tags = ["bar", "panel", "service", "network", "indicator"]
+dependencies = ["internetometer"]
+
+# Plugin-level settings shared by the service, widget, and panel.
+[[setting]]
+key = "command"
+type = "string"
+label_key = "settings.command.label"
+description_key = "settings.command.description"
+default = "internetometer"
+
+[[setting]]
+key = "timeout_sec"
+type = "int"
+label_key = "settings.timeout_sec.label"
+description_key = "settings.timeout_sec.description"
+default = 30
+min = 10
+max = 300
+
+[[setting]]
+key = "gauge_max"
+type = "int"
+label_key = "settings.gauge_max.label"
+description_key = "settings.gauge_max.description"
+default = 500
+min = 50
+max = 5000
+
+[[setting]]
+key = "tick_step"
+type = "int"
+label_key = "settings.tick_step.label"
+description_key = "settings.tick_step.description"
+default = 100
+min = 5
+max = 1000
+
+[[setting]]
+key = "running_color"
+type = "select"
+label_key = "settings.running_color.label"
+description_key = "settings.running_color.description"
+default = "primary"
+options = [
+    { value = "primary", label_key = "settings.running_color.options.primary" },
+    { value = "secondary", label_key = "settings.running_color.options.secondary" },
+    { value = "tertiary", label_key = "settings.running_color.options.tertiary" },
+    { value = "error", label_key = "settings.running_color.options.error" },
+    { value = "on_surface", label_key = "settings.running_color.options.on_surface" },
+    { value = "custom", label_key = "settings.running_color.options.custom" },
+]
+
+[[setting]]
+key = "running_color_custom"
+type = "color"
+label_key = "settings.running_color_custom.label"
+description_key = "settings.running_color_custom.description"
+default = "#ff8800"
+visible_when = { key = "running_color", values = ["custom"] }
+
+# Headless engine: runs `internetometer -all -json` on demand and publishes
+# the result as shared state. The widget and panel only render it.
+[[service]]
+id = "service"
+entry = "service.luau"
+
+[[widget]]
+id = "widget"
+entry = "widget.luau"
+
+  [[widget.setting]]
+  key = "glyph"
+  type = "glyph"
+  label_key = "settings.glyph.label"
+  default = "gauge"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 400
+height = "content"
+max_height = 540
+placement = "attached"
+position = "auto"
+open_near_click = true
